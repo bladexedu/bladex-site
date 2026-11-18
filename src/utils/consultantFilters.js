@@ -25,6 +25,8 @@ export const COUNTRIES = [
   { name: 'Malta', region: 'Europe', keywords: ['malta'] },
   { name: 'Netherlands', region: 'Europe', keywords: ['netherlands'] },
   { name: 'Poland', region: 'Europe', keywords: ['poland'] },
+  { name: 'Portugal', region: 'Europe', keywords: ['portugal'] },
+  { name: 'Greece', region: 'Europe', keywords: ['greece'] },
   { name: 'Romania', region: 'Europe', keywords: ['romania'] },
   { name: 'Slovakia', region: 'Europe', keywords: ['slovakia'] },
   { name: 'Sweden', region: 'Europe', keywords: ['sweden'] },
@@ -39,6 +41,7 @@ export const COUNTRIES = [
   { name: 'South Korea', region: 'Asia', keywords: ['korea', 'south korea'] },
   { name: 'Taiwan', region: 'Asia', keywords: ['taiwan'] },
   { name: 'Thailand', region: 'Asia', keywords: ['thailand'] },
+  { name: 'Vietnam', region: 'Asia', keywords: ['vietnam'] },
   { name: 'Australia', region: 'Oceania', keywords: ['australia'] },
   { name: 'New Zealand', region: 'Oceania', keywords: ['new zealand', 'nz'] },
 ];
@@ -76,7 +79,8 @@ export const AREA_MAP = {
   'Social Science and Education': [
     'french', 'linguistics', 'fle', 'language teaching', 'delf', 'dalf',
     'political science', 'public administration', 'humanities', 'literature', 'history', 'philosophy',
-    'applied linguistics', 'international organizations',
+    'applied linguistics', 'international organizations', 'archaeology', 'archaeological science',
+    'bioarchaeology', 'cultural heritage science', 'digital archaeology',
   ],
   'Pre-University': [
     'ib diploma', 'foundation year', 'foundation', 'preparatory', 'pre-u', 'pre-university',

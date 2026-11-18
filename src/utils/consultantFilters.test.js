@@ -123,6 +123,41 @@ describe('matchesFilters', () => {
     assert.equal(matchesFilters(htike, withFilters({ destination: 'Asia' })), true);
   });
 
+  it('reaches the new Portugal, Greece, and Vietnam destinations', () => {
+    const yin = {
+      name: 'Yin Min Myat',
+      country_of_expertise: 'Portugal, Greece, Poland, Italy, UK',
+      major_subject_expertise: ['Archaeology', 'Cultural Heritage Science'],
+      area_of_expertise: ['International University Applications'],
+    };
+    const olivia = {
+      name: 'Zin Mon Han @ Olivia',
+      country_of_expertise: 'Vietnam',
+      major_subject_expertise: ['Biotechnology'],
+      area_of_expertise: ['University Admissions'],
+    };
+
+    assert.equal(matchesFilters(yin, withFilters({ destination: 'Europe' })), true);
+    assert.equal(matchesFilters(yin, withFilters({ country: 'Portugal' })), true);
+    assert.equal(matchesFilters(yin, withFilters({ country: 'Greece' })), true);
+    assert.equal(matchesFilters(olivia, withFilters({ destination: 'Asia' })), true);
+    assert.equal(matchesFilters(olivia, withFilters({ country: 'Vietnam' })), true);
+  });
+
+  it('places archaeology subjects under Social Science and Education', () => {
+    const yin = {
+      name: 'Yin Min Myat',
+      country_of_expertise: 'Poland',
+      major_subject_expertise: ['Archaeology', 'Bioarchaeology', 'Digital Archaeology'],
+      area_of_expertise: [],
+    };
+
+    assert.equal(
+      matchesFilters(yin, withFilters({ area: 'Social Science and Education' })),
+      true,
+    );
+  });
+
   it('filters by country', () => {
     const poland = { name: 'May Thet Khine', country_of_expertise: 'Poland' };
     const germany = { name: 'Arkar Min Myat', country_of_expertise: 'Germany' };

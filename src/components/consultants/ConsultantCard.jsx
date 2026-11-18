@@ -85,6 +85,16 @@ const LOCATION_MAP = {
   'su myat myint san':       'United Kingdom',
   'ei thandar phyo':         'South Korea',
   'shwe eain lin':           'Malta',
+  'aung phone pyae @ richard': 'Hong Kong',
+  'aye thandar phyo':        'Romania',
+  'min htet naing @ dan':    'Canada',
+  'nyan lynn htet':          'Italy',
+  'phoo myat mon':           'Ireland',
+  'phyo khant thu':          'Netherlands',
+  'thet naing soe':          'Germany',
+  'thun mi mi thein':        'Canada',
+  'yin min myat':            'Poland',
+  'zin mon han @ olivia':    'Vietnam',
 };
 
 export default function ConsultantCard({ consultant: c, index }) {
