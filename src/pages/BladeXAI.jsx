@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion, useReducedMotion } from 'framer-motion';
-import { ArrowRight } from 'lucide-react';
+import { ArrowRight, Download } from 'lucide-react';
 import { solidButton } from '@/utils/glassStyles';
 import StarfieldBackground from '@/components/shared/StarfieldBackground';
 
@@ -47,12 +47,6 @@ const PIXEL_GLOBE = [
   [2, 10, 12, 1], [2, 11, 12, 1], [3, 12, 10, 1], [4, 13, 8, 1], [6, 14, 4, 1],
   [7, 2, 2, 12], [3, 5, 10, 1], [2, 8, 12, 1], [3, 11, 10, 1],
   [4, 4, 1, 1], [11, 4, 1, 1], [4, 12, 1, 1], [11, 12, 1, 1],
-];
-const PIXEL_SOON = [
-  [2, 7, 2, 2], [7, 7, 2, 2], [12, 7, 2, 2],
-  [3, 5, 1, 1], [8, 5, 1, 1], [13, 5, 1, 1],
-  [3, 10, 1, 1], [8, 10, 1, 1], [13, 10, 1, 1],
-  [1, 3, 14, 1], [1, 12, 14, 1], [1, 3, 1, 10], [14, 3, 1, 10],
 ];
 const PIXEL_BOT = [
   [7, 1, 2, 1], [7, 2, 2, 2],
@@ -471,26 +465,33 @@ export default function BladeXAI() {
               viewport={{ once: true }}
               transition={{ duration: 0.35, delay: 0.06 }}
               whileHover={{ y: -3 }}
-              className="relative flex gap-4 sm:gap-5 rounded-2xl border border-dashed border-slate-600/80 bg-[#12151c]/80 p-5 sm:p-6 backdrop-blur-sm"
+              className="relative flex gap-4 sm:gap-5 rounded-2xl border border-red-500/35 bg-gradient-to-br from-[#1a1216] to-[#151921] p-5 sm:p-6 shadow-[0_0_40px_rgba(239,68,68,0.08)]"
             >
-              <div className="relative z-10 flex h-14 w-14 shrink-0 items-center justify-center rounded-sm border-2 border-slate-500 bg-slate-800">
-                <PixelIcon cells={PIXEL_SOON} size={24} className="text-slate-100" />
+              <div className="relative z-10 flex h-14 w-14 shrink-0 items-center justify-center rounded-sm border-2 border-red-500/40 bg-red-500/15">
+                <Download className="h-6 w-6 text-red-400" aria-hidden />
               </div>
               <div className="min-w-0 flex-1 pt-0.5">
                 <div className="flex flex-wrap items-center gap-2.5">
-                  <h3 className="text-lg sm:text-xl font-bold text-white/90 tracking-tight">
-                    Many more to come...
+                  <h3 className="text-lg sm:text-xl font-bold text-white tracking-tight">
+                    BladeX Education iOS App
                   </h3>
-                  <span className="rounded-full border border-slate-600 bg-slate-800/60 px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-slate-400">
-                    Soon
+                  <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-emerald-400">
+                    <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
+                    Live
                   </span>
                 </div>
-                <p className="mt-2 text-sm text-slate-500 leading-relaxed max-w-lg">
-                  New initiatives are already in the works. Stay tuned.
+                <p className="mt-2 text-sm text-slate-400 leading-relaxed max-w-lg">
+                  The BladeX Education app is now live on iOS. Download it from the Apple App Store.
                 </p>
-                <p className="mt-3 text-[11px] font-medium uppercase tracking-[0.2em] text-slate-600">
-                  On the roadmap
-                </p>
+                <a
+                  href="https://apps.apple.com/us/app/bladex-education/id6823008885"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-4 inline-flex items-center gap-2 rounded-lg border border-red-500/35 bg-red-500/10 px-3.5 py-2 text-xs font-semibold text-red-300 transition-colors hover:bg-red-500/20 hover:text-white"
+                >
+                  <Download className="h-4 w-4" aria-hidden />
+                  Download on the App Store
+                </a>
               </div>
             </motion.div>
           </div>

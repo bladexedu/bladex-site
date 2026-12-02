@@ -1,6 +1,7 @@
 import React from 'react';
 import StarfieldBackground from '@/components/shared/StarfieldBackground';
 import { Link, useLocation } from 'react-router-dom';
+import { Download } from 'lucide-react';
 import { createPageUrl } from '@/utils';
 import {
   FacebookIcon,
@@ -53,9 +54,22 @@ export default function Footer() {
               alt="BladeX Education"
               className="h-10 w-auto object-contain mb-4"
             />
-            <p className="text-slate-400 text-sm leading-relaxed mb-6">
+            <p className="text-slate-400 text-sm leading-relaxed mb-4">
               Guiding Myanmar students toward quality international education, clear pathways, and successful long-term careers abroad.
             </p>
+            <a
+              href="https://apps.apple.com/us/app/bladex-education/id6823008885"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Download BladeX Education on the Apple App Store"
+              className="group mb-6 inline-flex items-center gap-3 rounded-xl bg-white px-4 py-2.5 text-slate-950 transition-colors hover:bg-slate-100"
+            >
+              <Download className="h-5 w-5 shrink-0 transition-transform group-hover:translate-y-0.5" aria-hidden />
+              <span className="text-left leading-none">
+                <span className="block text-[10px] font-semibold uppercase tracking-[0.14em] text-slate-500">Download on the</span>
+                <span className="mt-1 block text-sm font-bold">Apple App Store</span>
+              </span>
+            </a>
             {/* Social icon buttons */}
             <div className="flex gap-2 flex-wrap">
               {socials.map(({ Icon, href, label, color }) => (
