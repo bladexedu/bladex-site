@@ -192,7 +192,7 @@ const starDots = [
   { top: '40%', left: '92%', size: 2, delay: 0.9 },
 ];
 
-const HERO_TITLE = 'BladeX AI';
+const HERO_TITLE = 'InfineraX AI';
 
 const sectionLabel = 'font-ai-display text-red-500 font-semibold text-xs uppercase tracking-widest';
 
@@ -304,7 +304,7 @@ export default function BladeXAI() {
             <span className={sectionLabel}>Our Mission</span>
             <h2 className="mt-3 text-3xl md:text-4xl font-bold text-white">Technology, Demystified</h2>
             <p className="mt-6 text-base sm:text-lg text-slate-400 leading-relaxed">
-              BladeX AI is our dedicated technical division — focused on sharing the latest in artificial
+              InfineraX AI is our dedicated technical division — focused on sharing the latest in artificial
               intelligence, emerging technology trends, and insights into what AI is truly capable of. Beyond
               content, our team builds and supports real technical projects, including the BladeX platform
               itself and initiatives yet to come.
@@ -456,7 +456,7 @@ export default function BladeXAI() {
                   </span>
                 </div>
                 <p className="mt-2 text-sm text-slate-400 leading-relaxed max-w-lg">
-                  The platform you are on right now — designed and built in-house by the BladeX AI & Tech
+                  The platform you are on right now — designed and built in-house by the InfineraX AI & Tech
                   team.
                 </p>
                 <p className="mt-3 text-[11px] font-medium uppercase tracking-[0.2em] text-red-500/80">
@@ -515,7 +515,7 @@ export default function BladeXAI() {
             <span className={sectionLabel}>The Minds Behind It</span>
             <h2 className="mt-3 text-3xl md:text-4xl font-bold text-white">Leadership</h2>
             <p className="mt-4 text-sm text-slate-500 max-w-xl mx-auto">
-              The vision and technical expertise driving BladeX AI & Technology forward.
+              The vision and technical expertise driving InfineraX AI & Technology forward.
             </p>
           </motion.div>
 
@@ -605,7 +605,7 @@ export default function BladeXAI() {
           </motion.div>
 
           <p className="mt-12 text-center text-[11px] font-semibold uppercase tracking-[0.3em] text-slate-500">
-            <span className="text-red-500/80">BladeX</span> AI & Technology
+            <span className="text-red-500/80">InfineraX</span> AI & Technology
           </p>
         </div>
       </section>
@@ -681,7 +681,7 @@ export default function BladeXAI() {
               Stay Connected
             </h2>
             <p className="mt-4 text-sm sm:text-base text-slate-400 max-w-md mx-auto leading-relaxed">
-              Follow BladeX AI & Technology as we build the future.
+              Follow InfineraX AI & Technology as we build the future.
             </p>
             <a
               href="https://www.facebook.com/profile.php?id=61591631907089"

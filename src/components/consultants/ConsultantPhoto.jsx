@@ -10,6 +10,7 @@ export default function ConsultantPhoto({
   alt,
   transformOptions,
   className = 'w-full h-full object-cover object-[center_10%]',
+  imageStyle,
   placeholderClassName = 'w-10 h-10 text-blue-500',
   rootClassName = 'absolute inset-0',
   eager = false,
@@ -81,6 +82,7 @@ export default function ConsultantPhoto({
           src={src}
           alt={alt}
           className={className}
+          style={imageStyle}
           loading="lazy"
           decoding="async"
           onError={() => {

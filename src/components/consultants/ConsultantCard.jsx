@@ -97,11 +97,25 @@ const LOCATION_MAP = {
   'zin mon han @ olivia':    'Vietnam',
 };
 
+const PHOTO_STYLE_MAP = {
+  'aye thandar phyo': {
+    objectPosition: 'center 50%',
+    transform: 'scale(1.8)',
+  },
+  'nyan lynn htet': {
+    transform: 'scale(2.6) translateY(-22%)',
+  },
+  'phyo khant thu': {
+    transform: 'scale(2.6) translateY(-22%)',
+  },
+};
+
 export default function ConsultantCard({ consultant: c, index }) {
   const [profileOpen, setProfileOpen] = useState(false);
   const firstName = c.name.split(' ')[0];
   const initials = c.name.split(' ').map(n => n[0]).slice(0, 2).join('');
   const location = LOCATION_MAP[c.name.toLowerCase()];
+  const photoStyle = PHOTO_STYLE_MAP[c.name.toLowerCase()];
 
   return (
     <motion.div
@@ -145,6 +159,7 @@ export default function ConsultantCard({ consultant: c, index }) {
             photoUrl={c.photo_url}
             alt={c.name}
             transformOptions={CONSULTANT_PHOTO_CARD}
+            imageStyle={photoStyle}
           />
         </div>
         <h3 className="relative text-base font-bold text-white leading-tight">{c.name}</h3>
@@ -195,6 +210,7 @@ export default function ConsultantCard({ consultant: c, index }) {
                         photoUrl={c.photo_url}
                         alt={c.name}
                         transformOptions={CONSULTANT_PHOTO_DIALOG}
+                        imageStyle={photoStyle}
                         rootClassName="absolute inset-0"
                         eager
                       />

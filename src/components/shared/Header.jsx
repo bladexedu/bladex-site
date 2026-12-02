@@ -11,7 +11,7 @@ const navLinks = [
   { name: 'Programs', page: 'Programs' },
   { name: 'Consultants', page: 'Consultants' },
   { name: 'Social', page: 'Social' },
-  { name: 'BladeX AI', page: 'BladeXAI', badge: 'New' },
+  { name: 'InfineraX AI', page: 'BladeXAI', badge: 'New' },
 ];
 
 const aiBookCta =
@@ -113,10 +113,7 @@ export default function Header() {
                   } ${linkClass(link.page, { withUnderline: !link.badge })}`}
                 >
                   {link.badge ? (
-                    <>
-                      <span className={underlineClass(link.page)}>BladeX</span>
-                      {' '}AI
-                    </>
+                    <span className={underlineClass(link.page)}>{link.name}</span>
                   ) : (
                     link.name
                   )}
