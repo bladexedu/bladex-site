@@ -163,7 +163,7 @@ const FOUNDERS = [
     university: 'University of Ottawa',
     note: "Driving the organization's strategy, marketing initiatives, and long-term vision.",
     gradient: 'from-blue-500 to-indigo-600',
-    photo: 'https://ogtzrtrxcbapbfpamoxr.supabase.co/storage/v1/object/public/consultant-photos/1.jpg',
+    photo: '/sb/storage/v1/object/public/consultant-photos/1.jpg',
     location: 'Canada',
   },
   {
@@ -174,7 +174,7 @@ const FOUNDERS = [
     university: 'Rutgers University',
     note: 'Overseeing the organizational structure, internal communications, and seamless day-to-day operations.',
     gradient: 'from-emerald-500 to-teal-600',
-    photo: 'https://ogtzrtrxcbapbfpamoxr.supabase.co/storage/v1/object/public/consultant-photos/2.jpg',
+    photo: '/sb/storage/v1/object/public/consultant-photos/2.jpg',
     location: 'United States',
   },
   {
@@ -186,7 +186,7 @@ const FOUNDERS = [
     note: 'Managing technical infrastructure, platform development, and digital systems for BladeX.',
     gradient: 'from-slate-600 to-slate-800',
     photo:
-      'https://ogtzrtrxcbapbfpamoxr.supabase.co/storage/v1/object/sign/Team/ktr.jpg?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV84ZWY5ZjAzNS00OWY3LTQ4MDUtYmRmZi02N2IxYzU3NWY5ZmEiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJUZWFtL2t0ci5qcGciLCJpYXQiOjE3NzUxNjg5MzIsImV4cCI6MjA5MDUyODkzMn0.d3OZOvYByl1VJDYs5aayrs6_3gD6Eu370-egVFqTo3A',
+      '/sb/storage/v1/object/sign/Team/ktr.jpg?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV84ZWY5ZjAzNS00OWY3LTQ4MDUtYmRmZi02N2IxYzU3NWY5ZmEiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJUZWFtL2t0ci5qcGciLCJpYXQiOjE3NzUxNjg5MzIsImV4cCI6MjA5MDUyODkzMn0.d3OZOvYByl1VJDYs5aayrs6_3gD6Eu370-egVFqTo3A',
     location: 'Canada',
   },
 ];
@@ -201,7 +201,7 @@ const ADVISORY_BOARD_MEMBERS = [
     university: 'UCSF',
     note: 'Bringing firsthand experience and a student-centered perspective to help BladeX better understand the experiences, challenges, and aspirations of students pursuing education abroad.',
     gradient: 'from-rose-500 to-pink-600',
-    photo: 'https://ogtzrtrxcbapbfpamoxr.supabase.co/storage/v1/object/public/consultant-photos/4.jpg',
+    photo: '/sb/storage/v1/object/public/consultant-photos/4.jpg',
     location: 'United States',
   },
   {
@@ -212,7 +212,7 @@ const ADVISORY_BOARD_MEMBERS = [
     university: 'University of Melbourne',
     note: 'Bringing experience in organizational development and team collaboration to help strengthen BladeX’s internal structure, culture, and foundation for growth.',
     gradient: 'from-violet-500 to-indigo-600',
-    photo: 'https://ogtzrtrxcbapbfpamoxr.supabase.co/storage/v1/object/public/consultant-photos/5.jpg',
+    photo: '/sb/storage/v1/object/public/consultant-photos/5.jpg',
     location: 'Australia',
   },
   {
@@ -236,7 +236,7 @@ const ADVISORY_BOARD_MEMBERS = [
       </>
     ),
     gradient: 'from-cyan-500 to-blue-600',
-    photo: 'https://ogtzrtrxcbapbfpamoxr.supabase.co/storage/v1/object/public/consultant-photos/6.jpg',
+    photo: '/sb/storage/v1/object/public/consultant-photos/6.jpg',
     location: 'Japan',
   },
 ];
@@ -249,7 +249,7 @@ const CORE_CONTRIBUTORS = [
     university: 'University of Wrocław',
     note: 'Contributing valuable ideas and recommendations to help BladeX expand its global network, connect with potential team members, and identify new opportunities for growth.',
     gradient: 'from-sky-500 to-blue-600',
-    photo: 'https://ogtzrtrxcbapbfpamoxr.supabase.co/storage/v1/object/public/consultant-photos/15.jpg',
+    photo: '/sb/storage/v1/object/public/consultant-photos/15.jpg',
     location: 'Poland · India',
   },
 ];
@@ -262,7 +262,7 @@ const TEAM_MEMBERS = [
     university: 'High School Graduate',
     degree: 'GED & SAT',
     photo:
-      'https://ogtzrtrxcbapbfpamoxr.supabase.co/storage/v1/object/sign/Team/myat-min-htet.jpg?token=eyJraWQiOiI4ZWY5ZjAzNS00OWY3LTQ4MDUtYmRmZi02N2IxYzU3NWY5ZmEiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJUZWFtL215YXQtbWluLWh0ZXQuanBnIiwic2NvcGUiOiJkb3dubG9hZCIsImlhdCI6MTc5MjI1NjI2MSwiZXhwIjoyMTA3NjE2MjYxfQ.xEw2cFi3hkstyh9XSO-HMiSMiyAON2MmTewyS94LnEI',
+      '/sb/storage/v1/object/sign/Team/myat-min-htet.jpg?token=eyJraWQiOiI4ZWY5ZjAzNS00OWY3LTQ4MDUtYmRmZi02N2IxYzU3NWY5ZmEiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJUZWFtL215YXQtbWluLWh0ZXQuanBnIiwic2NvcGUiOiJkb3dubG9hZCIsImlhdCI6MTc5MjI1NjI2MSwiZXhwIjoyMTA3NjE2MjYxfQ.xEw2cFi3hkstyh9XSO-HMiSMiyAON2MmTewyS94LnEI',
     photoPosition: 'object-[center_30%]',
   },
   {
@@ -272,7 +272,7 @@ const TEAM_MEMBERS = [
     university: 'High School Graduate',
     degree: 'GED & SAT',
     photo:
-      'https://ogtzrtrxcbapbfpamoxr.supabase.co/storage/v1/object/sign/Team/thin-thiri-san.jpg?token=eyJraWQiOiI4ZWY5ZjAzNS00OWY3LTQ4MDUtYmRmZi02N2IxYzU3NWY5ZmEiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJUZWFtL3RoaW4tdGhpcmktc2FuLmpwZyIsInNjb3BlIjoiZG93bmxvYWQiLCJpYXQiOjE3ODg4MTI0NTQsImV4cCI6MjEwNDE3MjQ1NH0.zaNSYcksCY9a_d51cLJbFoMphAh_lkWuT9TKydQqK2w',
+      '/sb/storage/v1/object/sign/Team/thin-thiri-san.jpg?token=eyJraWQiOiI4ZWY5ZjAzNS00OWY3LTQ4MDUtYmRmZi02N2IxYzU3NWY5ZmEiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJUZWFtL3RoaW4tdGhpcmktc2FuLmpwZyIsInNjb3BlIjoiZG93bmxvYWQiLCJpYXQiOjE3ODg4MTI0NTQsImV4cCI6MjEwNDE3MjQ1NH0.zaNSYcksCY9a_d51cLJbFoMphAh_lkWuT9TKydQqK2w',
   },
   {
     name: 'Myint Zu Linn',
@@ -281,7 +281,7 @@ const TEAM_MEMBERS = [
     university: 'Pearson Edexcel',
     degree: 'International Advanced Level (IAL)',
     photo:
-      'https://ogtzrtrxcbapbfpamoxr.supabase.co/storage/v1/object/sign/Team/myint-zu-linn.png?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV84ZWY5ZjAzNS00OWY3LTQ4MDUtYmRmZi02N2IxYzU3NWY5ZmEiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJUZWFtL215aW50LXp1LWxpbm4ucG5nIiwic2NvcGUiOiJkb3dubG9hZCIsImlhdCI6MTc4NjIzOTIxOCwiZXhwIjoyMTAxNTk5MjE4fQ.lXrNoPWH9fOnR0NO7mImrhYjd3r3P-ZKZLf6nJnJedU',
+      '/sb/storage/v1/object/sign/Team/myint-zu-linn.png?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV84ZWY5ZjAzNS00OWY3LTQ4MDUtYmRmZi02N2IxYzU3NWY5ZmEiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJUZWFtL215aW50LXp1LWxpbm4ucG5nIiwic2NvcGUiOiJkb3dubG9hZCIsImlhdCI6MTc4NjIzOTIxOCwiZXhwIjoyMTAxNTk5MjE4fQ.lXrNoPWH9fOnR0NO7mImrhYjd3r3P-ZKZLf6nJnJedU',
   },
   {
     name: 'Poe Pearl Thwe',
@@ -290,7 +290,7 @@ const TEAM_MEMBERS = [
     university: 'UC Berkeley',
     degree: 'Undergraduate, Economics',
     photo:
-      'https://ogtzrtrxcbapbfpamoxr.supabase.co/storage/v1/object/sign/Team/poe-pearl-thwe.jpg?token=eyJraWQiOiI4ZWY5ZjAzNS00OWY3LTQ4MDUtYmRmZi02N2IxYzU3NWY5ZmEiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJUZWFtL3BvZS1wZWFybC10aHdlLmpwZyIsInNjb3BlIjoiZG93bmxvYWQiLCJpYXQiOjE3OTIyNTYyNjIsImV4cCI6MjEwNzYxNjI2Mn0.Wad3i2CeAU8dmvbew2jaU0eAilM3Q3yQg6QipSUyYms',
+      '/sb/storage/v1/object/sign/Team/poe-pearl-thwe.jpg?token=eyJraWQiOiI4ZWY5ZjAzNS00OWY3LTQ4MDUtYmRmZi02N2IxYzU3NWY5ZmEiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJUZWFtL3BvZS1wZWFybC10aHdlLmpwZyIsInNjb3BlIjoiZG93bmxvYWQiLCJpYXQiOjE3OTIyNTYyNjIsImV4cCI6MjEwNzYxNjI2Mn0.Wad3i2CeAU8dmvbew2jaU0eAilM3Q3yQg6QipSUyYms',
     photoPosition: 'object-[center_20%]',
   },
   {
@@ -300,7 +300,7 @@ const TEAM_MEMBERS = [
     university: 'University of Bristol',
     degree: 'BEng(Hons) Mechanical Engineering',
     photo:
-      'https://ogtzrtrxcbapbfpamoxr.supabase.co/storage/v1/object/sign/Team/thuriya-kyaw.jpg?token=eyJraWQiOiI4ZWY5ZjAzNS00OWY3LTQ4MDUtYmRmZi02N2IxYzU3NWY5ZmEiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJUZWFtL3RodXJpeWEta3lhdy5qcGciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzkyMjU2MjY0LCJleHAiOjIxMDc2MTYyNjR9.ZjynJ83OVn0xl5Tt-EwuJPQva452mhEwMv7u9qAw7sg',
+      '/sb/storage/v1/object/sign/Team/thuriya-kyaw.jpg?token=eyJraWQiOiI4ZWY5ZjAzNS00OWY3LTQ4MDUtYmRmZi02N2IxYzU3NWY5ZmEiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJUZWFtL3RodXJpeWEta3lhdy5qcGciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzkyMjU2MjY0LCJleHAiOjIxMDc2MTYyNjR9.ZjynJ83OVn0xl5Tt-EwuJPQva452mhEwMv7u9qAw7sg',
     photoPosition: 'object-[center_42%]',
   },
   {
@@ -310,7 +310,7 @@ const TEAM_MEMBERS = [
     university: 'YAIS',
     degree: 'Senior, graduating June 2027',
     photo:
-      'https://ogtzrtrxcbapbfpamoxr.supabase.co/storage/v1/object/sign/Team/nang-nang.jpg?token=eyJraWQiOiI4ZWY5ZjAzNS00OWY3LTQ4MDUtYmRmZi02N2IxYzU3NWY5ZmEiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJUZWFtL25hbmctbmFuZy5qcGciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzkyMjU2MjY2LCJleHAiOjIxMDc2MTYyNjZ9.HmCj4LCt6jhwIIdGm_H-swcA-MkVWI88e1i8_JSmj8U',
+      '/sb/storage/v1/object/sign/Team/nang-nang.jpg?token=eyJraWQiOiI4ZWY5ZjAzNS00OWY3LTQ4MDUtYmRmZi02N2IxYzU3NWY5ZmEiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJUZWFtL25hbmctbmFuZy5qcGciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzkyMjU2MjY2LCJleHAiOjIxMDc2MTYyNjZ9.HmCj4LCt6jhwIIdGm_H-swcA-MkVWI88e1i8_JSmj8U',
     photoPosition: 'object-[center_18%]',
   },
   {
@@ -320,7 +320,7 @@ const TEAM_MEMBERS = [
     university: 'Sunway College',
     degree: 'Completed A-Levels',
     photo:
-      'https://ogtzrtrxcbapbfpamoxr.supabase.co/storage/v1/object/sign/Team/felix.jpg?token=eyJraWQiOiI4ZWY5ZjAzNS00OWY3LTQ4MDUtYmRmZi02N2IxYzU3NWY5ZmEiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJUZWFtL2ZlbGl4LmpwZyIsInNjb3BlIjoiZG93bmxvYWQiLCJpYXQiOjE3OTIyNTYyNjcsImV4cCI6MjEwNzYxNjI2N30.9BMAUQWohqSr-CceuFpBFyCVfQ6zBGpfoh_W_0GUjpk',
+      '/sb/storage/v1/object/sign/Team/felix.jpg?token=eyJraWQiOiI4ZWY5ZjAzNS00OWY3LTQ4MDUtYmRmZi02N2IxYzU3NWY5ZmEiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJUZWFtL2ZlbGl4LmpwZyIsInNjb3BlIjoiZG93bmxvYWQiLCJpYXQiOjE3OTIyNTYyNjcsImV4cCI6MjEwNzYxNjI2N30.9BMAUQWohqSr-CceuFpBFyCVfQ6zBGpfoh_W_0GUjpk',
     photoPosition: 'object-[center_22%]',
   },
   {
@@ -330,7 +330,7 @@ const TEAM_MEMBERS = [
     university: 'YUFL',
     degree: 'Diploma in English Communication Skills',
     photo:
-      'https://ogtzrtrxcbapbfpamoxr.supabase.co/storage/v1/object/sign/Team/nay-chi.jpg?token=eyJraWQiOiI4ZWY5ZjAzNS00OWY3LTQ4MDUtYmRmZi02N2IxYzU3NWY5ZmEiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJUZWFtL25heS1jaGkuanBnIiwic2NvcGUiOiJkb3dubG9hZCIsImlhdCI6MTc5MjI1NjM4NiwiZXhwIjoyMTA3NjE2Mzg2fQ.jkdKG-PSEErODE9M8roSttpzbP7x4RiXKwbUM4Ulyfc',
+      '/sb/storage/v1/object/sign/Team/nay-chi.jpg?token=eyJraWQiOiI4ZWY5ZjAzNS00OWY3LTQ4MDUtYmRmZi02N2IxYzU3NWY5ZmEiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJUZWFtL25heS1jaGkuanBnIiwic2NvcGUiOiJkb3dubG9hZCIsImlhdCI6MTc5MjI1NjM4NiwiZXhwIjoyMTA3NjE2Mzg2fQ.jkdKG-PSEErODE9M8roSttpzbP7x4RiXKwbUM4Ulyfc',
     photoPosition: 'object-[center_30%]',
   },
 ];
