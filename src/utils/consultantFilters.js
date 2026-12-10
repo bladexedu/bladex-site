@@ -101,7 +101,10 @@ export const AREA_FILTER_EXCLUDES = {
 };
 
 const DEGREE_TAG_MAP = {
-  Undergraduate: ['bachelor', 'college', 'college admission', 'university admission', 'pre-med'],
+  Undergraduate: [
+    'bachelor', 'college', 'college admission', 'university admission',
+    'university and course selection', 'pre-med',
+  ],
   "Master's": ['master', 'graduate school'],
   PhD: ['phd', 'graduate school', 'research proposal', 'research application', 'dphil'],
   'Pre-University / High School': ['highschool', 'high school', 'uwc', 'foundation', 'a-level', 'pre-u'],

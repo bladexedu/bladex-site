@@ -72,6 +72,20 @@ describe('matchesFilters', () => {
     );
   });
 
+  it('recognizes university and course selection as Undergraduate guidance', () => {
+    const mateo = {
+      name: 'Thant Htet Soe @ Mateo',
+      country_of_expertise: 'Spain',
+      major_subject_expertise: ['Business', 'International Business'],
+      area_of_expertise: ['International Education Guidance', 'University and Course Selection'],
+    };
+
+    assert.equal(
+      matchesFilters(mateo, withFilters({ degree: 'Undergraduate' })),
+      true,
+    );
+  });
+
   it('filters by name search', () => {
     assert.equal(
       matchesFilters(sett, { degree: 'all', destination: 'all', area: 'all' }, 'sett'),
