@@ -144,6 +144,16 @@ describe('matchesFilters', () => {
     assert.equal(matchesFilters(olivia, withFilters({ country: 'Vietnam' })), true);
   });
 
+  it('reaches Estonia and Spain through Europe and country filters', () => {
+    const san = { name: 'San Yadanar Soe', country_of_expertise: 'Estonia' };
+    const mateo = { name: 'Thant Htet Soe @ Mateo', country_of_expertise: 'Spain' };
+
+    assert.equal(matchesFilters(san, withFilters({ destination: 'Europe' })), true);
+    assert.equal(matchesFilters(san, withFilters({ country: 'Estonia' })), true);
+    assert.equal(matchesFilters(mateo, withFilters({ destination: 'Europe' })), true);
+    assert.equal(matchesFilters(mateo, withFilters({ country: 'Spain' })), true);
+  });
+
   it('places archaeology subjects under Social Science and Education', () => {
     const yin = {
       name: 'Yin Min Myat',

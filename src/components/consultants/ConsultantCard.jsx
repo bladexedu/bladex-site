@@ -95,6 +95,11 @@ const LOCATION_MAP = {
   'thun mi mi thein':        'Canada',
   'yin min myat':            'Poland',
   'zin mon han @ olivia':    'Vietnam',
+  'lin lett shwe yee thant': 'Vietnam',
+  'san yadanar soe':         'Estonia',
+  'saw thiri naing':         'Singapore',
+  'thant htet soe @ mateo':  'Spain',
+  'ye wai yan':              'Poland',
 };
 
 const PHOTO_STYLE_MAP = {
