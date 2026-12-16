@@ -258,7 +258,7 @@ const TEAM_MEMBERS = [
   {
     name: 'Myat Min Htet',
     department: 'Operations',
-    role: 'Operations Lead & Data Analyst',
+    role: 'Operations & Analytics Manager',
     university: 'High School Graduate',
     degree: 'GED & SAT',
     photo:
@@ -268,7 +268,7 @@ const TEAM_MEMBERS = [
   {
     name: 'Thin Thiri San',
     department: 'Operations',
-    role: 'Operations Lead & Market Research Analyst',
+    role: 'Operations & Research Manager',
     university: 'High School Graduate',
     degree: 'GED & SAT',
     photo:
