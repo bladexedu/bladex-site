@@ -83,6 +83,7 @@ export const AREA_MAP = {
     'political science', 'public administration', 'humanities', 'literature', 'history', 'philosophy',
     'applied linguistics', 'international organizations', 'archaeology', 'archaeological science',
     'bioarchaeology', 'cultural heritage science', 'digital archaeology',
+    'education sciences', 'educational psychology', 'teacher education', 'educational research',
   ],
   'Pre-University': [
     'ib diploma', 'foundation year', 'foundation', 'preparatory', 'pre-u', 'pre-university',

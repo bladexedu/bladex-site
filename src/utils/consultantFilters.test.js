@@ -168,6 +168,14 @@ describe('matchesFilters', () => {
     assert.equal(matchesFilters(mateo, withFilters({ country: 'Spain' })), true);
   });
 
+  it('matches education subjects without treating general study advice as a subject', () => {
+    const keywords = AREA_MAP['Social Science and Education'];
+    for (const subject of ['Education Sciences', 'Educational Psychology', 'Teacher Education', 'Educational Research']) {
+      assert.equal(majorMatchesStudyArea([subject], keywords), true);
+    }
+    assert.equal(majorMatchesStudyArea(['International Education Guidance'], keywords), false);
+  });
+
   it('places archaeology subjects under Social Science and Education', () => {
     const yin = {
       name: 'Yin Min Myat',

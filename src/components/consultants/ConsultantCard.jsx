@@ -100,9 +100,19 @@ const LOCATION_MAP = {
   'saw thiri naing':         'Singapore',
   'thant htet soe @ mateo':  'Spain',
   'ye wai yan':              'Poland',
+  'aung phone naing':        'Italy',
+  'james oo':                'Malaysia',
+  'thu thu htike':           'Hungary',
 };
 
 const PHOTO_STYLE_MAP = {
+  'aung phone naing': {
+    transform: 'scale(2.5) translate(-1%, -5%)',
+  },
+  'thu thu htike': {
+    objectPosition: 'center 50%',
+    transform: 'scale(3.3) translate(-14%, -5%)',
+  },
   'aye thandar phyo': {
     objectPosition: 'center 50%',
     transform: 'scale(1.8)',
