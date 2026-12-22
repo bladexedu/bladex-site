@@ -128,6 +128,9 @@ const PHOTO_STYLE_MAP = {
 export default function ConsultantCard({ consultant: c, index }) {
   const [profileOpen, setProfileOpen] = useState(false);
   const firstName = c.name.split(' ')[0];
+  const bookingUrl = /^https:\/\//i.test(c.booking_url?.trim())
+    ? c.booking_url.trim()
+    : 'https://calendly.com/bladexedu/advising-session';
   const initials = c.name.split(' ').map(n => n[0]).slice(0, 2).join('');
   const location = LOCATION_MAP[c.name.toLowerCase()];
   const photoStyle = PHOTO_STYLE_MAP[c.name.toLowerCase()];
@@ -327,7 +330,7 @@ export default function ConsultantCard({ consultant: c, index }) {
             {/* CTA Footer */}
             <div className="px-9 py-5 border-t border-black/[0.07] flex-shrink-0 bg-[#f0efe9]">
               <a
-                href={c.booking_url || 'https://calendly.com/bladexedu/advising-session'}
+                href={bookingUrl}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="group flex items-center justify-center gap-2.5 w-full text-white font-semibold py-[15px] rounded-[14px] text-[15px] transition-all"
@@ -345,7 +348,7 @@ export default function ConsultantCard({ consultant: c, index }) {
         </Dialog>
 
         <a
-          href={c.booking_url || 'https://calendly.com/bladexedu/advising-session'}
+          href={bookingUrl}
           target="_blank"
           rel="noopener noreferrer"
           className="flex-1 flex items-center justify-center gap-1.5 text-sm font-bold text-white py-2.5 rounded-xl shadow-lg shadow-blue-800/40 hover:scale-105 transition-transform duration-200"

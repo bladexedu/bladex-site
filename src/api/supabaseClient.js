@@ -9,5 +9,7 @@ const clientUrl = supabaseUrl && typeof window !== 'undefined'
   : supabaseUrl;
 
 export const supabase = supabaseUrl && supabaseAnonKey
-  ? createClient(clientUrl, supabaseAnonKey)
+  ? createClient(clientUrl, supabaseAnonKey, {
+      auth: { persistSession: false, autoRefreshToken: false, detectSessionInUrl: false },
+    })
   : null;

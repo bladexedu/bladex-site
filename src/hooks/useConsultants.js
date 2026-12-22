@@ -5,7 +5,10 @@ async function fetchActiveConsultants() {
   if (!supabase) return [];
   const { data, error } = await supabase
     .from('consultants')
-    .select('*')
+    .select(`
+      id, name, role, bio, photo_url, booking_url, current_studies, current_occupation,
+      country_of_expertise, region, area_of_expertise, major_subject_expertise
+    `)
     .eq('is_active', true)
     .order('order')
     .limit(200);
