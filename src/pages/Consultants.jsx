@@ -56,8 +56,10 @@ const REGION_META = {
   Oceania: { label: 'Oceania', subtitle: 'Australia · New Zealand', img: imgOceania },
 };
 
+const MEDICINE_AREA = 'Medicine & Health Sciences';
+
 const AREA_KEYS = [
-  'Medicine & Health Sciences',
+  MEDICINE_AREA,
   'Engineering & Architecture',
   'Business & Finance',
   'Computer Science & IT',
@@ -66,7 +68,7 @@ const AREA_KEYS = [
 ];
 
 const AREA_META = {
-  'Medicine & Health Sciences': { subtitle: 'Medicine · Biosciences · Health · and more', img: imgMedicine },
+  [MEDICINE_AREA]: { subtitle: 'Medicine · Biosciences · Health · and more', img: imgMedicine },
   'Engineering & Architecture': { subtitle: 'Mechanical · Biomedical · Architecture · and more', img: imgEngineering },
   'Business & Finance': { subtitle: 'Commerce · Finance · Marketing · and more', img: imgBusiness },
   'Computer Science & IT': { subtitle: 'Software · Data Science · IT · and more', img: imgCompSci },
@@ -117,28 +119,26 @@ function StudyPickerCard({ label, subtitle, image, gradient, onClick, tall = fal
 export default function Consultants() {
   const { data: consultants = [], isLoading: loading, isError, refetch } = useConsultants();
   const location = useLocation();
-  const [filters, setFilters] = useState(EMPTY_FILTERS);
+  const params = new URLSearchParams(location.search);
+  const initialArea = params.get('area') === 'medicine' ? MEDICINE_AREA : null;
+  const startAtPicker = !initialArea && params.get('browse') !== 'all';
+  const [filters, setFilters] = useState(() => ({ ...EMPTY_FILTERS, area: initialArea ?? 'all' }));
   const [search, setSearch] = useState('');
-  const [showRegionPicker, setShowRegionPicker] = useState(
-    () => new URLSearchParams(location.search).get('browse') !== 'all',
-  );
+  const [showRegionPicker, setShowRegionPicker] = useState(startAtPicker);
   const [pickerStep, setPickerStep] = useState('main');
   const [selectedRegion, setSelectedRegion] = useState(null);
-  const [selectedArea, setSelectedArea] = useState(null);
+  const [selectedArea, setSelectedArea] = useState(initialArea);
   const [shuffleSeed, setShuffleSeed] = useState(0);
 
-  // Re-clicking "Consultants" in the nav doesn't remount this page,
-  // so reset to the choose-path picker on every navigation event.
-  // `?browse=all` skips the picker and opens the full roster.
+  // The nav can reopen this route without remounting the page.
   useEffect(() => {
-    const browseAll = new URLSearchParams(location.search).get('browse') === 'all';
-    setShowRegionPicker(!browseAll);
+    setShowRegionPicker(startAtPicker);
     setPickerStep('main');
     setSelectedRegion(null);
-    setSelectedArea(null);
-    setFilters(EMPTY_FILTERS);
+    setSelectedArea(initialArea);
+    setFilters({ ...EMPTY_FILTERS, area: initialArea ?? 'all' });
     setSearch('');
-  }, [location.key, location.search]);
+  }, [location.key, initialArea, startAtPicker]);
 
   const displayedConsultants = useMemo(() => {
     if (shuffleSeed === 0) return consultants;
@@ -402,10 +402,7 @@ export default function Consultants() {
             </motion.div>
           ) : (() => {
             const filtered = displayedConsultants.filter(c => matchesFilters(c, filters, search));
-            const clearAll = () => {
-              setFilters(EMPTY_FILTERS);
-              setSearch('');
-            };
+            const clearAll = handleBrowseAll;
             return (
               <>
                 {/* Back + region chip */}

@@ -174,6 +174,7 @@ const guidance = {
 
 const medicine = {
   id: 'medicine',
+  consultantArea: 'medicine',
   isNew: true,
   title: 'Medicine & Healthcare Majors Guidance Program',
   tagline: 'Explore your options with people who’ve studied in the field.',
@@ -285,6 +286,15 @@ function ProgramCard({ program, reverse }) {
               <span aria-hidden className="mt-1 h-2 w-2 shrink-0 rotate-45 bg-emerald-400" />
               <span>{program.note}</span>
             </div>
+            {program.consultantArea && (
+              <Link
+                to={`${createPageUrl('Consultants')}?area=${program.consultantArea}`}
+                className="group mt-5 inline-flex items-center gap-2 self-end text-sm font-semibold text-white after:absolute after:-inset-10 after:rounded-3xl hover:underline focus-visible:outline-none focus-visible:after:ring-4 focus-visible:after:ring-inset focus-visible:after:ring-blue-400"
+              >
+                View medical consultants
+                <ArrowRight aria-hidden className="h-4 w-4 motion-safe:transition-transform group-hover:translate-x-1" />
+              </Link>
+            )}
           </div>
         </div>
       </div>
