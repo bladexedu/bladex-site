@@ -70,9 +70,9 @@ function TracksDecor() {
 }
 
 const PURPOSE_METRICS = [
-  { to: 50, label: 'Consultants', Icon: Users },
-  { to: 30, label: 'Countries', Icon: Globe },
-  { to: 20, label: 'Fields of Study', Icon: GraduationCap },
+  { to: 65, label: 'Consultants', Icon: Users },
+  { to: 35, label: 'Countries', Icon: Globe },
+  { to: 30, label: 'Fields of Study', Icon: GraduationCap },
 ];
 
 function MetricStat({ to, label, Icon, delay = 0 }) {

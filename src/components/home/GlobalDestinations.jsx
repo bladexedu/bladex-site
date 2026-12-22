@@ -117,7 +117,7 @@ export default function GlobalDestinations() {
             </p>
             <div className="mt-8 -mx-8 border-t border-blue-200/80 sm:-mx-10" />
             <div className="mt-8 flex flex-wrap items-center justify-center gap-x-4 gap-y-2 sm:gap-x-5">
-              {['30+ Countries', 'Multiple Continents', 'Countless Possibilities'].map((label) => (
+              {['35+ Countries', 'Multiple Continents', 'Countless Possibilities'].map((label) => (
                 <CheckPoint key={label} label={label} tone="blue" />
               ))}
             </div>

@@ -186,7 +186,26 @@ const starDots = [
   { top: '40%', left: '92%', size: 2, delay: 0.9 },
 ];
 
-const HERO_TITLE = 'InfineraX AI';
+function InfineraXLogo({ markOnly = false, className }) {
+  const filterId = React.useId();
+  return (
+    <svg
+      viewBox={markOnly ? '224 630 240 240' : '224 630 1052 240'}
+      className={className}
+      aria-hidden="true"
+      overflow="hidden"
+    >
+      {/* Drop the white canvas and turn black lettering white, preserving the red mark. */}
+      <filter id={filterId} colorInterpolationFilters="sRGB">
+        <feColorMatrix values="0 0 0 0 1
+                               -1 1 0 0 1
+                               -1 1 0 0 1
+                               0 -1 0 1 0" />
+      </filter>
+      <image href="/infinerax.png" width="1500" height="1500" filter={`url(#${filterId})`} />
+    </svg>
+  );
+}
 
 const sectionLabel = 'font-ai-display text-red-500 font-semibold text-xs uppercase tracking-widest';
 
@@ -208,40 +227,13 @@ export default function BladeXAI() {
             transition={{ duration: 0.4, ease: 'easeOut' }}
             className="flex flex-col items-center"
           >
-            <div className="flex items-center gap-4 sm:gap-5">
-              <img
-                src="/bladex-ai-mark.png?v=4"
-                alt=""
-                className="h-14 w-auto sm:h-16 md:h-20 object-contain shrink-0"
-              />
-              <h1
-                className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold leading-none tracking-tight whitespace-nowrap"
-                aria-label={HERO_TITLE}
-              >
-                {HERO_TITLE.split('').map((character, index) => {
-                  const isAi = index >= HERO_TITLE.indexOf('AI');
-                  return (
-                    <motion.span
-                      key={`${character}-${index}`}
-                      aria-hidden="true"
-                      className={`inline-block ${isAi ? 'text-red-500' : 'text-white'}`}
-                      initial={reduceMotion ? false : { opacity: 0 }}
-                      animate={{ opacity: 1 }}
-                      transition={{
-                        duration: reduceMotion ? 0 : 0.01,
-                        delay: reduceMotion ? 0 : 0.2 + index * 0.08,
-                      }}
-                    >
-                      {character === ' ' ? '\u00A0' : character}
-                    </motion.span>
-                  );
-                })}
-              </h1>
-            </div>
+            <h1 className="w-full max-w-lg" aria-label="InfineraX AI">
+              <InfineraXLogo className="w-full" />
+            </h1>
             <motion.p
               initial={{ opacity: 0, y: 10 }}
               animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.35, delay: reduceMotion ? 0 : 1.1 }}
+              transition={{ duration: 0.35, delay: reduceMotion ? 0 : 0.25 }}
               className="mt-5 text-lg sm:text-xl text-slate-300 max-w-xl"
             >
               Simplifying The Future Of AI and Technology
@@ -388,12 +380,7 @@ export default function BladeXAI() {
                 aria-hidden
               >
                 <div className="relative flex h-16 w-16 items-center justify-center rounded-full border-2 border-red-500/70 bg-black shadow-[0_0_28px_rgba(239,68,68,0.55)] ring-4 ring-black">
-                  <img
-                    src="/bladex-ai-mark.png?v=4"
-                    alt=""
-                    className="h-8 w-8 object-contain"
-                    draggable={false}
-                  />
+                  <InfineraXLogo markOnly className="h-9 w-9" />
                 </div>
               </div>
             </div>
@@ -433,11 +420,7 @@ export default function BladeXAI() {
               className="relative flex gap-4 sm:gap-5 rounded-2xl border border-red-500/35 bg-gradient-to-br from-[#1a1216] to-[#151921] p-5 sm:p-6 shadow-[0_0_40px_rgba(239,68,68,0.08)]"
             >
               <div className="relative z-10 flex h-14 w-14 shrink-0 items-center justify-center rounded-sm border-2 border-red-500/40 bg-red-500/15">
-                <img
-                  src="/bladex-ai-mark.png?v=4"
-                  alt=""
-                  className="h-7 w-7 object-contain"
-                />
+                <InfineraXLogo markOnly className="h-9 w-9" />
               </div>
               <div className="min-w-0 flex-1 pt-0.5">
                 <div className="flex flex-wrap items-center gap-2.5">

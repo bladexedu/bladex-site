@@ -10,6 +10,7 @@ const programVisual = {
   consulting: { decor: 'rings' },
   mentorship: { decor: 'tracks' },
   guidance: { decor: 'squares' },
+  medicine: { decor: 'squares' },
 };
 
 function RingsDecor() {
@@ -155,6 +156,7 @@ const mentorship = {
 
 const guidance = {
   id: 'guidance',
+  isNew: true,
   title: 'Career & Future Guidance Program',
   tagline: "Connect what you're interested in with where you want to go.",
   description: "Whether you're choosing a career direction, exploring opportunities related to your field of study, or considering a change in career, our consultants are here to help you understand your options and find a path that fits your goals.",
@@ -168,6 +170,24 @@ const guidance = {
   ],
   note: 'A personalized session to help you connect your academic interests, skills, and experiences with potential career paths.',
   free: true,
+};
+
+const medicine = {
+  id: 'medicine',
+  isNew: true,
+  title: 'Medicine & Healthcare Majors Guidance Program',
+  tagline: 'Explore your options with people who’ve studied in the field.',
+  description: 'Whether you’re considering medical school or exploring other healthcare careers, our consultants draw on their own studies to help you compare programs abroad and choose a path that fits your goals.',
+  areasHeading: 'How We Can Help',
+  areas: [
+    { label: 'Medicine & Health Sciences', detail: 'Explore medicine, dentistry, pharmacy, nursing, biomedical sciences, public health, and related fields.' },
+    { label: 'Medical Education by Country', detail: 'Compare how medical programs are structured and how admissions work in different countries.' },
+    { label: 'Universities & Programs', detail: 'Find programs that fit your interests, qualifications, and career goals.' },
+    { label: 'Preparing to Apply', detail: 'Review prerequisites, entrance exams, language requirements, and application deadlines.' },
+    { label: 'Student Life & Training', detail: 'Hear what coursework, practical training, and daily life were like for our consultants.' },
+    { label: 'Careers & Licensing', detail: 'Explore career options, postgraduate training, specializations, and professional licensing requirements.' },
+  ],
+  note: 'Specialized guidance for students interested in studying medicine or health sciences abroad.',
 };
 
 const values = [
@@ -246,6 +266,11 @@ function ProgramCard({ program, reverse }) {
       <div className={`${reverse ? 'lg:col-start-2' : ''}`}>
         <div className="relative flex min-h-[360px] flex-col justify-between overflow-hidden rounded-3xl bg-[linear-gradient(165deg,#1e293b_0%,#0f172a_48%,#060b18_100%)] p-10 text-white">
           <ProgramDecor type={visual.decor} />
+          {program.isNew && (
+            <span className="absolute right-[-20px] top-[11px] z-10 w-[76px] rotate-45 bg-[#db233a] text-white text-center text-[8px] font-bold uppercase leading-[14px] tracking-wide">
+              New
+            </span>
+          )}
           <div className="relative z-10 flex flex-1 flex-col justify-between">
             <div>
               <p className="mb-2 text-sm font-extrabold uppercase tracking-widest text-white">
@@ -257,7 +282,7 @@ function ProgramCard({ program, reverse }) {
               <p className="text-sm italic text-slate-300">"{program.tagline}"</p>
             </div>
             <div className="mt-8 flex items-start gap-2.5 rounded-xl border border-white/10 bg-white/5 px-4 py-3 text-xs text-white/90">
-              <span aria-hidden className="mt-1 h-2 w-2 shrink-0 rotate-45 bg-red-500" />
+              <span aria-hidden className="mt-1 h-2 w-2 shrink-0 rotate-45 bg-emerald-400" />
               <span>{program.note}</span>
             </div>
           </div>
@@ -314,6 +339,7 @@ export default function Programs() {
           <ProgramCard program={consulting} reverse={false} />
           <ProgramCard program={mentorship} reverse={true} />
           <ProgramCard program={guidance} reverse={false} />
+          <ProgramCard program={medicine} reverse={true} />
         </div>
 
       </section>

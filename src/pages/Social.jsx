@@ -6,6 +6,7 @@ import {
   YouTubeIcon,
   TelegramIcon,
   LinkedInIcon,
+  TikTokIcon,
 } from '@/components/shared/SocialIcons';
 import { sectionBadgeClass } from '@/utils/glassStyles';
 import StarfieldBackground from '@/components/shared/StarfieldBackground';
@@ -55,6 +56,16 @@ const channels = [
     badge: 'Company Page',
     comingSoon: false,
   },
+  {
+    platform: 'TikTok',
+    handle: '@bladex.education',
+    description: 'Short videos with study abroad tips and updates from BladeX.',
+    url: 'https://www.tiktok.com/@bladex.education',
+    customIcon: <TikTokIcon className="w-11 h-11 rounded-xl flex-shrink-0" />,
+    color: { bg: 'bg-black' },
+    cta: 'TikTok',
+    comingSoon: false,
+  },
 ];
 
 export default function Social() {
@@ -97,7 +108,7 @@ export default function Social() {
                     whileInView={{ opacity: 1, x: 0 }}
                     viewport={{ once: true }}
                     transition={{ duration: 0.25, ease: 'easeOut', delay: i * 0.03 }}
-                    className="bg-[#f7f6f3] border border-slate-200 rounded-2xl shadow-sm hover:shadow-md transition-shadow duration-300 flex items-center gap-4 px-5 py-4"
+                    className="bg-[#f7f6f3] border border-slate-200 rounded-2xl shadow-sm hover:shadow-md transition-shadow duration-300 flex items-center gap-2 px-3 py-4 sm:gap-4 sm:px-5"
                   >
                     {ch.customIcon ?? (
                       <div className={`${ch.color.bg} w-11 h-11 rounded-xl flex items-center justify-center flex-shrink-0`}>

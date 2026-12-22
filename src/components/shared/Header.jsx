@@ -89,7 +89,7 @@ export default function Header() {
       >
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between py-4">
-            <Link to={createPageUrl('Home')} className="flex items-center h-11 shrink-0">
+            <Link to={createPageUrl('Home')} className="relative flex items-center h-11 shrink-0">
               <img
                 src="/bladeX_logo_original-removebg-preview.png"
                 alt="BladeX Education"
@@ -100,6 +100,11 @@ export default function Header() {
                       ? 'brightness-0 opacity-85'
                       : 'brightness-100 opacity-100'
                 }`}
+              />
+              <img
+                src="/santa-hat.svg"
+                alt=""
+                className="pointer-events-none absolute -left-1 -top-[9px] w-[40px] drop-shadow-sm"
               />
             </Link>
 

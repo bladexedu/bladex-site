@@ -1,13 +1,13 @@
 import React from 'react';
 import StarfieldBackground from '@/components/shared/StarfieldBackground';
 import { Link, useLocation } from 'react-router-dom';
-import { Download } from 'lucide-react';
 import { createPageUrl } from '@/utils';
 import {
   FacebookIcon,
   YouTubeIcon,
   TelegramIcon,
   LinkedInIcon,
+  TikTokIcon,
   EmailIcon,
 } from '@/components/shared/SocialIcons';
 
@@ -25,6 +25,7 @@ const socials = [
   { Icon: YouTubeIcon, href: 'http://www.youtube.com/@Bladex-edu', label: 'YouTube', color: 'hover:bg-red-600/20 hover:border-red-500/40 hover:shadow-[0_0_12px_rgba(239,68,68,0.35)]' },
   { Icon: TelegramIcon, href: 'https://t.me/bladexedu', label: 'Telegram', color: 'hover:bg-cyan-600/20 hover:border-cyan-500/40 hover:shadow-[0_0_12px_rgba(34,211,238,0.35)]' },
   { Icon: LinkedInIcon, href: 'https://www.linkedin.com/company/bladex-education/', label: 'LinkedIn', color: 'hover:bg-blue-700/20 hover:border-blue-400/40 hover:shadow-[0_0_12px_rgba(96,165,250,0.35)]' },
+  { Icon: TikTokIcon, href: 'https://www.tiktok.com/@bladex.education', label: 'TikTok', color: 'hover:bg-white/10 hover:border-white/40' },
 ];
 
 const aiSocialHover =
@@ -61,14 +62,14 @@ export default function Footer() {
               href="https://apps.apple.com/us/app/bladex-education/id6823008885"
               target="_blank"
               rel="noopener noreferrer"
-              aria-label="Download BladeX Education on the Apple App Store"
-              className="group mb-6 inline-flex items-center gap-3 rounded-xl bg-white px-4 py-2.5 text-slate-950 transition-colors hover:bg-slate-100"
+              className="mb-6 inline-block rounded-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
             >
-              <Download className="h-5 w-5 shrink-0 transition-transform group-hover:translate-y-0.5" aria-hidden />
-              <span className="text-left leading-none">
-                <span className="block text-[10px] font-semibold uppercase tracking-[0.14em] text-slate-500">Download on the</span>
-                <span className="mt-1 block text-sm font-bold">Apple App Store</span>
-              </span>
+              <img
+                src="/download-on-the-app-store.svg"
+                alt="Download BladeX Education on the App Store"
+                width="144"
+                height="48"
+              />
             </a>
             {/* Social icon buttons */}
             <div className="flex gap-2 flex-wrap">

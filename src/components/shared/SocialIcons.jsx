@@ -46,3 +46,15 @@ export function EmailIcon({ className = 'w-11 h-11' }) {
     </svg>
   );
 }
+
+export function TikTokIcon({ className = 'w-11 h-11' }) {
+  const note = 'M26 11h5a8 8 0 0 0 8 8v5a13 13 0 0 1-8-2.75V31a10 10 0 1 1-10-10h1v5h-1a5 5 0 1 0 5 5Z';
+  return (
+    <svg xmlns="http://www.w3.org/2000/svg" className={className} viewBox="0 0 48 48" aria-hidden>
+      <rect x="4" y="4" width="40" height="40" rx="8" fill="#000" />
+      <path d={note} fill="#25F4EE" transform="translate(-1.5 -2.5)" />
+      <path d={note} fill="#FE2C55" transform="translate(1 0)" />
+      <path d={note} fill="#fff" transform="translate(0 -1.5)" />
+    </svg>
+  );
+}
